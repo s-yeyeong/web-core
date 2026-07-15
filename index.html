@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="s-yeyeong의 개발 포트폴리오 웹사이트입니다. 웹 개발 프로젝트와 기술 스택을 소개합니다.">
+
+  <title>Portfolio | s-yeyeong</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JavaScript -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ========== HEADER & NAVIGATION ========== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#hero" class="logo">Portfolio</a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="다크 모드 전환">
+          <i class="fas fa-moon icon-moon"></i>
+          <i class="fas fa-sun icon-sun"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nav Overlay (Mobile) -->
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main>
+
+    <!-- ── Hero Section ── -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <span class="hero-badge">👋 환영합니다</span>
+        <h1 class="hero-title">
+          안녕하세요,<br>
+          <span class="highlight">웹 개발자</span>입니다.
+        </h1>
+        <p class="hero-typing" id="hero-typing">
+          사용자 경험을 중시하는 프론트엔드 개발을 합니다.<span class="cursor"></span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> 프로젝트 보기
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-envelope"></i> 연락하기
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About Section ── -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">About Me</h2>
+        <p class="section-subtitle animate-on-scroll">저에 대해 소개합니다</p>
+
+        <div class="about-content animate-on-scroll">
+          <div class="about-image">
+            <div class="about-image-wrapper">
+              <img src="images/profile.png" alt="s-yeyeong 프로필 사진">
+            </div>
+          </div>
+          <div class="about-text">
+            <h3>끊임없이 성장하는 개발자</h3>
+            <p>
+              안녕하세요! 웹 개발에 열정을 가진 개발자입니다.
+              HTML, CSS, JavaScript를 기반으로 사용자 친화적인 웹 경험을 만드는 것을 좋아합니다.
+            </p>
+            <p>
+              클린 코드와 직관적인 UI/UX 디자인을 추구하며,
+              새로운 기술을 배우고 프로젝트에 적용하는 과정을 즐깁니다.
+            </p>
+            <div class="about-info">
+              <div class="about-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Seoul, Korea</span>
+              </div>
+              <div class="about-info-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Web Developer</span>
+              </div>
+              <div class="about-info-item">
+                <i class="fas fa-code"></i>
+                <span>Frontend</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Skills Section ── -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Skills</h2>
+        <p class="section-subtitle animate-on-scroll">사용하는 기술 스택입니다</p>
+
+        <div class="skills-grid">
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <p>시맨틱 마크업과 접근성을 고려한 구조적인 웹 페이지를 작성합니다.</p>
+          </article>
+
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, 애니메이션을 활용한 반응형 디자인을 구현합니다.</p>
+          </article>
+
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+            <h3>JavaScript</h3>
+            <p>ES6+ 문법과 비동기 처리로 동적인 웹 애플리케이션을 개발합니다.</p>
+          </article>
+
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <h3>Git & GitHub</h3>
+            <p>버전 관리와 협업 도구를 활용하여 체계적으로 개발합니다.</p>
+          </article>
+
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <h3>React</h3>
+            <p>컴포넌트 기반 UI 개발과 상태 관리를 학습하고 있습니다.</p>
+          </article>
+
+          <article class="skill-card animate-on-scroll">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <h3>API & Data</h3>
+            <p>RESTful API 연동과 비동기 데이터 처리 경험이 있습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Projects Section (GitHub API) ── -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Projects</h2>
+        <p class="section-subtitle animate-on-scroll">GitHub에서 가져온 프로젝트 목록입니다</p>
+
+        <!-- Projects Container: JS가 상태별로 렌더링 -->
+        <div id="projects-container">
+          <!-- 로딩 상태 (초기) -->
+          <div class="projects-loading" id="projects-loading">
+            <div class="loading-spinner"></div>
+            <p>프로젝트를 불러오는 중...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact Section ── -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Contact</h2>
+        <p class="section-subtitle animate-on-scroll">궁금한 점이 있으시면 연락해주세요</p>
+
+        <div class="contact-wrapper animate-on-scroll">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">이름 <span class="required">*</span></label>
+              <input
+                type="text"
+                id="contact-name"
+                class="form-input"
+                placeholder="이름을 입력해주세요"
+                required
+              >
+              <div class="form-error" id="name-error">
+                <i class="fas fa-exclamation-circle"></i>
+                <span>이름을 입력해주세요.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">이메일 <span class="required">*</span></label>
+              <input
+                type="email"
+                id="contact-email"
+                class="form-input"
+                placeholder="email@example.com"
+                required
+              >
+              <div class="form-error" id="email-error">
+                <i class="fas fa-exclamation-circle"></i>
+                <span>올바른 이메일 주소를 입력해주세요.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">메시지 <span class="required">*</span></label>
+              <textarea
+                id="contact-message"
+                class="form-textarea"
+                placeholder="메시지를 입력해주세요"
+                required
+              ></textarea>
+              <div class="form-error" id="message-error">
+                <i class="fas fa-exclamation-circle"></i>
+                <span>메시지를 입력해주세요.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="form-submit" id="form-submit">
+              <i class="fas fa-paper-plane"></i> 보내기
+            </button>
+          </form>
+
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i>
+            <h3>메시지가 전송되었습니다!</h3>
+            <p>빠른 시일 내에 답변 드리겠습니다. 감사합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <span class="footer-logo">Portfolio</span>
+        <div class="footer-social">
+          <a href="https://github.com/s-yeyeong" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:hello@example.com" aria-label="이메일">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+        <p class="footer-copyright">&copy; 2026 s-yeyeong. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button class="scroll-top" id="scroll-top" aria-label="페이지 맨 위로">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+</body>
+</html>
