@@ -6,7 +6,7 @@
 
 // ── Constants ──
 const GITHUB_USERNAME = 's-yeyeong';
-const GITHUB_API_URL = `https://github.com/s-yeyeong/web-core.git`;
+const GITHUB_API_URL = `https://api.github.com/users/${GITHUB_USERNAME}/repos`;
 const SCROLL_TOP_THRESHOLD = 300;     // 스크롤 탑 버튼 표시 기준 (px)
 const NAV_SCROLL_THRESHOLD = 60;      // 네비게이션 배경 변경 기준 (px)
 const OBSERVER_THRESHOLD = 0.2;       // Intersection Observer 임계값
