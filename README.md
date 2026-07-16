@@ -3,13 +3,20 @@
 웹 개발 기초 학습 과제로, 순수 HTML, CSS, JavaScript만으로 만든 반응형 포트폴리오 웹사이트입니다.
 
 ## 🔗 배포 URL
-
-> GitHub Pages 배포 후 업데이트 예정  
+ 
 > `https://s-yeyeong.github.io/web-core/`
 
 ## 📸 스크린샷
 
-> 배포 후 데스크톱 / 모바일 / 다크모드 스크린샷 추가 예정
+* 데스크톱
+  <img width="1917" height="952" alt="image" src="https://github.com/user-attachments/assets/da897b71-2522-40f3-8d03-b2e8a9912d15" />
+
+* 모바일
+  <img width="1693" height="963" alt="image" src="https://github.com/user-attachments/assets/260932a7-ff80-4f66-973c-fe1f7c7d8c69" />
+
+* 다크모드
+* <img width="1887" height="957" alt="image" src="https://github.com/user-attachments/assets/f87d1860-08f0-40db-8030-359617439cb7" />
+
 
 ## 🛠 사용 기술
 
