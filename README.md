@@ -15,7 +15,7 @@
   <img width="1693" height="963" alt="image" src="https://github.com/user-attachments/assets/260932a7-ff80-4f66-973c-fe1f7c7d8c69" />
 
 * 다크모드
-* <img width="1887" height="957" alt="image" src="https://github.com/user-attachments/assets/f87d1860-08f0-40db-8030-359617439cb7" />
+  <img width="1887" height="957" alt="image" src="https://github.com/user-attachments/assets/f87d1860-08f0-40db-8030-359617439cb7" />
 
 
 ## 🛠 사용 기술
