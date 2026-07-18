@@ -5,6 +5,7 @@
 ## 🔗 배포 URL
  
 > `https://s-yeyeong.github.io/web-core/`
+> `https://s-yeyeong.github.io/web-portfolio/#projects`
 
 ## 📸 스크린샷
 
